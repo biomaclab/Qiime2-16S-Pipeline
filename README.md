@@ -17,6 +17,5 @@ Import → (optional) FastQC/MultiQC → Cutadapt per-region → DADA2 per-regio
 - Publishing guide in `docs/PUBLISHING.md`
 
 
-
 ## Methods for papers
 Read: `docs/METHODS.md`

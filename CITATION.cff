@@ -4,6 +4,8 @@ title: "QIIME2 16S Multi-Region Snakemake Pipeline"
 version: 1.0.0
 license: MIT
 authors:
-  - family-names: "YourName"
-    given-names: "YourGivenName"
-date-released: "2026-01-06"
+  - family-names: "Shahed"
+    given-names: "Khandker"
+  - family-names: "Islam"
+    given-names: "Sk Injamamul Islam"
+date-released: "2026-02-09"

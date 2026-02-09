@@ -1,6 +1,6 @@
 # Methods (Simple English)
 
-This pipeline runs a complete 16S rRNA amplicon workflow using **QIIME2 (2024.10)** with **Snakemake** so the analysis is reproducible and easy to rerun.
+This pipeline runs a complete 16S rRNA amplicon workflow using **QIIME2 v2024.10** with **Snakemake pipeline** for reproduciblity.
 
 ## Inputs
 - Paired-end FASTQ reads are provided using a QIIME2 manifest file (PairedEndFastqManifestPhred33V2 format).
@@ -28,7 +28,6 @@ Truncation lengths are controlled per region in `config.yaml`.
 ## Taxonomy assignment
 A reference database is selected by the user:
 - **SILVA 138** (default) or
-- **Greengenes 13_8**
 
 For each region:
 1) reference reads are extracted in silico using the selected primer pair
